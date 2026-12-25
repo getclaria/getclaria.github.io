@@ -16,8 +16,8 @@ VERSION = '1.0.0'
 # File name in the release folder, and the stable name people download.
 FILES = {'windows': (f'Claria-Setup-{VERSION}.exe', 'Claria-Setup.exe'),
          'android': (f'Claria-{VERSION}.apk', 'Claria.apk')}
-# Add 'android' once the release APK has been tested on a real phone.
-PUBLISHED = ['windows']
+# Platforms offered for download. Others are shown as coming soon.
+PUBLISHED = ['windows', 'android']
 
 
 def release_info(folder):
