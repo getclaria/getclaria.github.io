@@ -16,11 +16,14 @@ VERSION = '1.0.0'
 # File name in the release folder, and the stable name people download.
 FILES = {'windows': (f'Claria-Setup-{VERSION}.exe', 'Claria-Setup.exe'),
          'android': (f'Claria-{VERSION}.apk', 'Claria.apk')}
+# Add 'android' once the release APK has been tested on a real phone.
+PUBLISHED = ['windows']
 
 
 def release_info(folder):
     info = {}
-    for key, (source, name) in FILES.items():
+    for key in PUBLISHED:
+        source, name = FILES[key]
         data = (folder / source).read_bytes()
         info[key] = {'name': name, 'size': f'{len(data) / 2**20:.0f} MB', 'sha256': hashlib.sha256(data).hexdigest(),
                      'url': f'https://github.com/{REPO}/releases/latest/download/{name}'}
@@ -90,6 +93,13 @@ def home_page(lang, release):
     features = ''.join(f'<li><h3>{title}</h3><p>{text}</p></li>' for title, text in t['features'])
     cards = []
     for key in ('windows', 'android'):
+        if key not in release:
+            cards.append(f'''<article class="card">
+  <h3>{t[f'{key}_title']} <span class="badge">{t['soon']}</span></h3>
+  <p class="muted">{t[f'{key}_requires']}</p>
+  <p>{t[f'{key}_soon']}</p>
+</article>''')
+            continue
         r = release[key]
         steps = ''.join(f'<li>{s}</li>' for s in t[f'{key}_install'])
         cards.append(f'''<article class="card">
@@ -120,7 +130,7 @@ def home_page(lang, release):
 </section>
 <section class="phone">
   <div>
-    <h2>{t['phone_title']}</h2>
+    <h2>{t['phone_title']}{'' if 'android' in release else f' <span class="badge">{t["soon"]}</span>'}</h2>
     <p>{t['phone_text']}</p>
   </div>
   <img class="shot" src="/img/android-{code}.jpg" alt="{html.escape(t['shot_android'])}" width="540" height="1101" loading="lazy">
