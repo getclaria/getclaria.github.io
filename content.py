@@ -5,7 +5,7 @@ LANGUAGES = {
         'path': '/', 'language_name': 'English', 'language_label': 'Language', 'nav_label': 'Pages',
         'nav_home': 'Home', 'nav_guide': 'Guide', 'nav_privacy': 'Privacy', 'skip': 'Skip to content',
         'title': 'Claria · Print-ready photos from WhatsApp',
-        'description': 'Claria improves photos received by WhatsApp so they print well. Free beta for Windows and Android. Offline and private.',
+        'description': 'Claria improves photos received by WhatsApp so they print well. Free beta for Windows, Linux and Android. Offline and private.',
         'headline': 'Print-ready photos from WhatsApp.',
         'lead': 'Claria improves the photos your customers send, so they print well on paper and canvas. Choose the improvements and press one button.',
         'get': 'Download', 'promise': 'Free beta. Works offline. Your photos never leave your device.',
@@ -38,6 +38,13 @@ LANGUAGES = {
             'Windows may say it protected your PC, because the installer is not signed yet. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.',
             'Claria installs for your user, without administrator rights.',
         ],
+        'linux_title': 'Linux', 'linux_requires': 'Ubuntu 22.04 or later, Debian 12 or later and systems based on them, such as Linux Mint. 64-bit Intel or AMD. iPhone HEIC photos do not open on Linux yet.',
+        'linux_button': 'Download for Linux (.deb)',
+        'linux_install': [
+            'Open a terminal in the folder with the downloaded file.',
+            'Run this command: <code class="command">sudo apt install ./claria_amd64.deb</code>',
+            'Start Claria from your applications menu.',
+        ],
         'android_title': 'Android', 'android_requires': 'Android 10 or later, 64-bit phones.',
         'android_button': 'Download for Android',
         'android_install': [
@@ -51,13 +58,13 @@ LANGUAGES = {
             ('Get a good original', [
                 'Ask customers to send photos as a <strong>Document</strong> in WhatsApp: attach, Document, then choose the photo. The file arrives unchanged.',
                 'If that is not possible, ask them to send with <strong>HD</strong> turned on.',
-                'iPhone HEIC photos work too. On Windows they may need the HEIF Image Extensions and HEVC Video Extensions from Microsoft.',
+                'iPhone HEIC photos work too. On Windows they may need the HEIF Image Extensions and HEVC Video Extensions from Microsoft. Linux does not open them yet.',
             ]),
             ('Improve photos', [
                 'Add photos. On Android, you can also share them from WhatsApp to Claria.',
                 'Choose the enhancements. They apply to all photos. Switch to <strong>This photo</strong> to change just one.',
                 'Press <strong>Preview</strong> and drag the line to compare before and after.',
-                'Press <strong>Enhance</strong>. Originals are never changed. On Windows, copies go to Pictures\\Claria, or Claria in your user folder if Pictures syncs to OneDrive. On Android, to Pictures/Claria.',
+                'Press <strong>Enhance</strong>. Originals are never changed. On Windows, copies go to Pictures\\Claria, or Claria in your user folder if Pictures syncs to OneDrive. On Linux and Android, to Pictures/Claria.',
             ]),
             ('Prepare the print', [
                 'Choose a print size preset or type your own. Claria rates how sharp the print will look from a normal viewing distance.',
@@ -96,7 +103,7 @@ LANGUAGES = {
         'path': '/pt/', 'language_name': 'Português', 'language_label': 'Idioma', 'nav_label': 'Páginas',
         'nav_home': 'Início', 'nav_guide': 'Guia', 'nav_privacy': 'Privacidade', 'skip': 'Pular para o conteúdo',
         'title': 'Claria · Fotos do WhatsApp prontas para imprimir',
-        'description': 'O Claria melhora fotos recebidas pelo WhatsApp para que imprimam bem. Beta gratuito para Windows e Android. Sem internet e privado.',
+        'description': 'O Claria melhora fotos recebidas pelo WhatsApp para que imprimam bem. Beta gratuito para Windows, Linux e Android. Sem internet e privado.',
         'headline': 'Fotos do WhatsApp prontas para imprimir.',
         'lead': 'O Claria melhora as fotos que seus clientes enviam, para que fiquem boas no papel e no canvas. Escolha as melhorias e aperte um botão.',
         'get': 'Baixar', 'promise': 'Beta gratuito. Funciona sem internet. Suas fotos nunca saem do seu aparelho.',
@@ -129,6 +136,13 @@ LANGUAGES = {
             'O Windows pode dizer que protegeu o computador, porque o instalador ainda não é assinado. Escolha <strong>Mais informações</strong> e depois <strong>Executar assim mesmo</strong>.',
             'O Claria é instalado para o seu usuário, sem senha de administrador.',
         ],
+        'linux_title': 'Linux', 'linux_requires': 'Ubuntu 22.04 ou mais recente, Debian 12 ou mais recente e sistemas baseados neles, como o Linux Mint. 64 bits, Intel ou AMD. Fotos HEIC do iPhone ainda não abrem no Linux.',
+        'linux_button': 'Baixar para Linux (.deb)',
+        'linux_install': [
+            'Abra um terminal na pasta do arquivo baixado.',
+            'Execute este comando: <code class="command">sudo apt install ./claria_amd64.deb</code>',
+            'Abra o Claria pelo menu de aplicativos.',
+        ],
         'android_title': 'Android', 'android_requires': 'Android 10 ou mais recente, celulares de 64 bits.',
         'android_button': 'Baixar para Android',
         'android_install': [
@@ -142,13 +156,13 @@ LANGUAGES = {
             ('Consiga uma boa original', [
                 'Peça ao cliente para enviar a foto como <strong>Documento</strong> no WhatsApp: anexar, Documento e escolher a foto. O arquivo chega sem alterações.',
                 'Se não der, peça para enviar com a opção <strong>HD</strong> ativada.',
-                'Fotos HEIC do iPhone também funcionam. No Windows, podem precisar das Extensões de Imagem HEIF e de Vídeo HEVC da Microsoft.',
+                'Fotos HEIC do iPhone também funcionam. No Windows, podem precisar das Extensões de Imagem HEIF e de Vídeo HEVC da Microsoft. O Linux ainda não as abre.',
             ]),
             ('Melhore as fotos', [
                 'Adicione as fotos. No Android, você também pode compartilhá-las do WhatsApp com o Claria.',
                 'Escolha as melhorias. Elas valem para todas as fotos. Use <strong>Esta foto</strong> para mudar só uma.',
                 'Toque em <strong>Visualizar</strong> e arraste a linha para comparar antes e depois.',
-                'Toque em <strong>Melhorar</strong>. As originais nunca são alteradas. No Windows, as cópias vão para Imagens\\Claria, ou Claria na sua pasta de usuário se Imagens sincroniza com o OneDrive. No Android, para Pictures/Claria.',
+                'Toque em <strong>Melhorar</strong>. As originais nunca são alteradas. No Windows, as cópias vão para Imagens\\Claria, ou Claria na sua pasta de usuário se Imagens sincroniza com o OneDrive. No Linux e no Android, para Pictures/Claria.',
             ]),
             ('Prepare a impressão', [
                 'Escolha um tamanho padrão ou digite o seu. O Claria avalia a nitidez da impressão vista de uma distância normal.',
@@ -187,7 +201,7 @@ LANGUAGES = {
         'path': '/es/', 'language_name': 'Español', 'language_label': 'Idioma', 'nav_label': 'Páginas',
         'nav_home': 'Inicio', 'nav_guide': 'Guía', 'nav_privacy': 'Privacidad', 'skip': 'Saltar al contenido',
         'title': 'Claria · Fotos de WhatsApp listas para imprimir',
-        'description': 'Claria mejora las fotos recibidas por WhatsApp para que se impriman bien. Beta gratuita para Windows y Android. Sin internet y privado.',
+        'description': 'Claria mejora las fotos recibidas por WhatsApp para que se impriman bien. Beta gratuita para Windows, Linux y Android. Sin internet y privado.',
         'headline': 'Fotos de WhatsApp listas para imprimir.',
         'lead': 'Claria mejora las fotos que envían tus clientes, para que se vean bien en papel y lienzo. Elige las mejoras y pulsa un botón.',
         'get': 'Descargar', 'promise': 'Beta gratuita. Funciona sin internet. Tus fotos nunca salen de tu equipo.',
@@ -220,6 +234,13 @@ LANGUAGES = {
             'Windows puede decir que protegió tu equipo, porque el instalador aún no está firmado. Elige <strong>Más información</strong> y luego <strong>Ejecutar de todas formas</strong>.',
             'Claria se instala para tu usuario, sin permisos de administrador.',
         ],
+        'linux_title': 'Linux', 'linux_requires': 'Ubuntu 22.04 o posterior, Debian 12 o posterior y sistemas basados en ellos, como Linux Mint. 64 bits, Intel o AMD. Las fotos HEIC del iPhone aún no se abren en Linux.',
+        'linux_button': 'Descargar para Linux (.deb)',
+        'linux_install': [
+            'Abre una terminal en la carpeta del archivo descargado.',
+            'Ejecuta este comando: <code class="command">sudo apt install ./claria_amd64.deb</code>',
+            'Abre Claria desde el menú de aplicaciones.',
+        ],
         'android_title': 'Android', 'android_requires': 'Android 10 o posterior, teléfonos de 64 bits.',
         'android_button': 'Descargar para Android',
         'android_install': [
@@ -233,13 +254,13 @@ LANGUAGES = {
             ('Consigue una buena original', [
                 'Pide a tus clientes que envíen la foto como <strong>Documento</strong> en WhatsApp: adjuntar, Documento y elegir la foto. El archivo llega sin cambios.',
                 'Si no es posible, pide que la envíen con <strong>HD</strong> activado.',
-                'Las fotos HEIC del iPhone también funcionan. En Windows pueden requerir las extensiones de imagen HEIF y de vídeo HEVC de Microsoft.',
+                'Las fotos HEIC del iPhone también funcionan. En Windows pueden requerir las extensiones de imagen HEIF y de vídeo HEVC de Microsoft. En Linux aún no se abren.',
             ]),
             ('Mejora las fotos', [
                 'Añade las fotos. En Android también puedes compartirlas desde WhatsApp con Claria.',
                 'Elige las mejoras. Se aplican a todas las fotos. Usa <strong>Esta foto</strong> para cambiar solo una.',
                 'Pulsa <strong>Vista previa</strong> y arrastra la línea para comparar antes y después.',
-                'Pulsa <strong>Mejorar</strong>. Las originales nunca se modifican. En Windows, las copias van a Imágenes\\Claria, o a Claria en tu carpeta de usuario si Imágenes se sincroniza con OneDrive. En Android, a Pictures/Claria.',
+                'Pulsa <strong>Mejorar</strong>. Las originales nunca se modifican. En Windows, las copias van a Imágenes\\Claria, o a Claria en tu carpeta de usuario si Imágenes se sincroniza con OneDrive. En Linux y Android, a Pictures/Claria.',
             ]),
             ('Prepara la impresión', [
                 'Elige un tamaño predefinido o escribe el tuyo. Claria evalúa la nitidez de la impresión vista a una distancia normal.',

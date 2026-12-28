@@ -15,9 +15,10 @@ CONTACT = 'askclaria@gmail.com'
 VERSION = '1.0.0'
 # File name in the release folder, and the stable name people download.
 FILES = {'windows': (f'Claria-Setup-{VERSION}.exe', 'Claria-Setup.exe'),
+         'linux': (f'claria_{VERSION}_amd64.deb', 'claria_amd64.deb'),
          'android': (f'Claria-{VERSION}.apk', 'Claria.apk')}
 # Platforms offered for download. Others are shown as coming soon.
-PUBLISHED = ['windows', 'android']
+PUBLISHED = ['windows', 'linux', 'android']
 
 
 def release_info(folder):
@@ -92,7 +93,7 @@ def home_page(lang, release):
     code = lang
     features = ''.join(f'<li><h3>{title}</h3><p>{text}</p></li>' for title, text in t['features'])
     cards = []
-    for key in ('windows', 'android'):
+    for key in ('windows', 'linux', 'android'):
         if key not in release:
             cards.append(f'''<article class="card">
   <h3>{t[f'{key}_title']} <span class="badge">{t['soon']}</span></h3>

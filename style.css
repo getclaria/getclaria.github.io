@@ -51,6 +51,8 @@ figcaption { margin-top: .6rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1.25rem; }
 .badge { font-size: .75rem; font-weight: 600; padding: .1rem .5rem; border-radius: 1rem; border: 1px solid var(--muted); color: var(--muted); vertical-align: middle; }
 code { font-size: .8rem; word-break: break-all; }
+code.command { display: block; margin-top: .3rem; padding: .35rem .4rem; border: 1px solid var(--line); border-radius: .4rem; font-size: .75rem; white-space: nowrap; overflow-x: auto; word-break: normal; }
+.button + .muted { white-space: nowrap; }
 summary { cursor: pointer; }
 .prose { max-width: 46rem; padding: 2rem 0 3rem; }
 .prose h2 { margin-top: 2rem; }
